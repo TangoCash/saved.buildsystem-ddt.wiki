@@ -1,4 +1,4 @@
-# build neutrino flashimage for Mut@nt HD 51
+# build neutrino flashimage for AX/Mut@nt HD 51
 
 ## first build 
 
